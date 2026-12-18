@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="/tetraden/favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Page Not Found — TetraDen</title>
+<meta name="description" content="This page doesn't exist on TetraDen. Head back to the homepage or browse beginner nano aquarium guides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --abyss:#052420;
+    --gold:#E8B34B;
+    --cream:#F2EFE6;
+    --cream-dim:rgba(242,239,230,.72);
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Archivo',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{background:var(--abyss)}
+  body{
+    background:var(--abyss);
+    color:var(--cream);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:2rem 1.25rem;
+  }
+  .code{
+    font-family:var(--serif);
+    font-size:clamp(4rem,14vw,7rem);
+    font-weight:600;
+    color:var(--gold);
+    line-height:1;
+  }
+  h1{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(1.5rem,4.5vw,2.25rem);
+    margin:1rem 0 .75rem;
+  }
+  p{
+    color:var(--cream-dim);
+    max-width:32rem;
+    margin:0 auto 2rem;
+    line-height:1.6;
+  }
+  .links{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+  a.btn{
+    display:inline-block;
+    padding:.8rem 1.6rem;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+    font-size:.95rem;
+  }
+  a.primary{background:var(--gold);color:var(--abyss)}
+  a.ghost{border:1px solid rgba(242,239,230,.35);color:var(--cream)}
+  a.btn:hover{opacity:.88}
+  .brand{
+    margin-top:2.5rem;
+    font-size:.85rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--cream-dim);
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="code">404</div>
+  <h1>This tank is empty.</h1>
+  <p>The page you're looking for doesn't exist on TetraDen — it may have moved, or the link may be wrong. The guides are all still here.</p>
+  <div class="links">
+    <a class="btn primary" href="/tetraden/">Back to homepage</a>
+    <a class="btn ghost" href="/tetraden/guides/">Browse the guides</a>
+  </div>
+  <div class="brand">TetraDen</div>
+</main>
+</body>
+</html>
