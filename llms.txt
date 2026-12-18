@@ -1,0 +1,35 @@
+# TetraDen — khuramshahzadmarar10-afk.github.io/tetraden
+
+> TetraDen helps beginners keep nano aquariums (5–20 gallons) without the guesswork: honest step-by-step guides and a free stocking calculator that tells you how many fish a tank can safely hold.
+
+## Tools
+- [Stocking Calculator](https://khuramshahzadmarar10-afk.github.io/tetraden/#calculator): enter your tank size and fish to see whether the tank is safely stocked, fully stocked, or overstocked.
+
+## Guides
+- [All guides](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/): grouped into starting a tank, fish & plants, and care & fixes.
+- [Algae in a New Tank: What's Normal and How to Fix It](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/algae-new-tank-fixes/): New tank algae is often normal. Learn to identify brown diatoms, green dust and hair algae, then fix the light and nutrient imbalance safely.
+- [Nano Fish Compatibility Chart for 10 & 20 Gallons](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/aquarium-fish-compatibility-chart/): Which fish can share a 10 or 20 gallon? See the nano compatibility chart, three proven community recipes, and the mixes that fail quietly.
+- [Aquarium Light Hours for Beginners](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/aquarium-light-guide-beginners/): How many hours of aquarium light do plants need? For a low-tech planted nano tank, 6–8 hours a day — here's how to set it and read the signs.
+- [Aquarium Water Parameters: The 7 Numbers That Matter](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/aquarium-water-parameters-explained/): Ammonia, nitrite, nitrate, pH, GH, KH and temperature in plain words: what each means, the safe target, and when to test.
+- [Best Algae Eaters for Small Tanks (Honest Picks)](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-algae-eaters-small-tanks/): The best algae eaters for small tanks: otocinclus, nerite snails and shrimp that truly fit nano tanks — plus the ones sold as cleaners that grow huge.
+- [Best Filter for a 10 Gallon Tank](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-filter-for-10-gallon-tank/): Sponge, hang-on-back or internal filter for a 10 gallon tank? The 50–100 GPH flow target, a comparison, and the media rules that protect your cycle.
+- [Best Fish for a 10 Gallon Tank: 6 Picks](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-fish-10-gallon-tank/): Six beginner-friendly fish for a 10 gallon tank: neon tetras, male guppies, honey gourami, pygmy corydoras, ember tetras and cherry shrimp, with combos.
+- [Best Fish for a 20 Gallon Tank: Long vs Tall](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-fish-20-gallon-tank/): What fits a 20 gallon? Harlequin rasboras, tetras, corydoras, one honey gourami and shrimp — with group sizes for long and tall tanks.
+- [Best Fish for a 5 Gallon Tank (Honest List)](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-fish-5-gallon-tank/): The honest list of fish for a 5 gallon tank is short: one betta, a cherry shrimp colony, or a snail. Here is why, and what definitely does not belong.
+- [Best Substrate for a Planted Nano Tank](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/best-substrate-planted-nano-tank/): The best substrate for a planted nano tank compared honestly: aqua soil feeds plants, sand is gentle and cheap, gravel is the budget classic.
+- [Betta Fish Tank Setup: A Proper 5–10 Gallon Home](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/betta-fish-tank-setup/): Set up a proper betta fish tank in 5–10 gallons with the right heater, gentle filter, lid, soft plants, safe tank mates and feeding routine.
+- [Cherry Shrimp Tank Setup: 5–10 Gallon Colony Guide](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/cherry-shrimp-tank-setup/): Start a cherry shrimp colony in 5–10 gallons: GH/KH for molting, a baby-safe sponge filter, moss, drip acclimation and the copper warning.
+- [Why Is My Aquarium Water Cloudy? Causes and Fixes](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/cloudy-aquarium-water-causes/): Why is my aquarium water cloudy? Learn what white, green, brown and particle clouds mean in a fish tank and the safest fix for each cause at home.
+- [9 Easy Aquarium Plants for Beginners (No CO2 Needed)](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/easy-beginner-aquarium-plants/): Nine easy aquarium plants for beginners that grow without CO2 — anubias, java fern, crypts, moss and fast stems, with where each one goes.
+- [How to Set Up Your First Nano Tank, Step by Step](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/first-nano-tank-setup/): Set up your first nano tank the right way: equipment, filling, planting and cycling, step by step, so your first fish go into water that is ready.
+- [Guppy Tank Setup for Beginners (Size, Ratios, Fry)](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/guppy-tank-setup-beginners/): Guppy tank setup for beginners: the 10 gallon minimum, the 1 male to 2–3 female ratio, harder alkaline water — and a fry plan before you buy.
+- [How Many Fish in a 10 Gallon Tank? 8–12, Honestly](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/how-many-fish-10-gallon-tank/): A 10 gallon holds about 8–12 small fish, but species and group size change the number. See neon tetra, guppy, shrimp and honey gourami examples.
+- [How Many Neon Tetras in a 10 Gallon Tank?](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/how-many-neon-tetras-10-gallon/): Keep 10–12 neon tetras in a 10 gallon tank, or 8 plus a small cleanup crew. The honest numbers, the water they need, and how to add the school.
+- [Neon Tetra Care: Tank, Water, Food and Tank Mates](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/neon-tetra-care/): Neon tetra care made simple: groups of 8 or more, water at 72–76°F, dim light and plants, small foods, and the tank mates to choose and avoid.
+- [The Nitrogen Cycle for Beginners, Explained Simply](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/nitrogen-cycle-for-beginners/): The nitrogen cycle explained simply: how bacteria turn toxic ammonia into nitrite, then nitrate, and how to cycle a new tank safely with no fish.
+- [How Often Should You Change Water in a Small Tank?](https://khuramshahzadmarar10-afk.github.io/tetraden/guides/water-change-schedule-small-tank/): Learn how often to change water in a small fish tank, the simple weekly amount for 5–20 gallon nano tanks, and when extra changes are needed.
+
+## Notes
+- Advice is written for small beginner tanks of 5–20 gallons.
+- Content is educational; when in doubt, stock less — an understocked tank stays stable, an overstocked one can crash.
+- Sitemap: https://khuramshahzadmarar10-afk.github.io/tetraden/sitemap.xml
